@@ -1,0 +1,38 @@
+﻿# Environnements Python
+.venv/
+.venv_mt5/
+.venv_v13_cpu/
+env/
+venv/
+
+# Caches Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Caches / modèles / données lourdes
+.cache/
+work/
+working/
+models/
+
+# Fichiers lourds courants
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+
+# Système
+.DS_Store
+Thumbs.db
